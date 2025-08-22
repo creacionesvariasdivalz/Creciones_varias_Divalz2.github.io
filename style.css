@@ -1,0 +1,66 @@
+body
+{
+background-color: hotpink;
+font-family: "Madimi One";
+}
+.banner
+{
+    width: auto;
+    height: 310px;
+    background-image: url(https://fv5-5.files.fm/thumb_show.php?i=cy772uu638&view&v=1&PHPSESSID=54d55181c27d5171d1a1614f821508363022761c);
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+}
+
+.MENU
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.btn
+{
+    margin: 10px;
+    background-color:whitesmoke;
+    color: crimson;
+    padding: 25px 100px;
+    border-radius: 20px;
+    text-decoration:none;
+    font-size: 1.8rem;
+    border: 1px solid crimson;
+}
+
+.btn:hover
+{
+    color: rgb(255, 0, 255);
+    font-size: 1.9rem;
+    
+}
+
+
+.madimi-one-regular 
+{
+    font-family: "Madimi One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+footer 
+{
+    width: auto;
+    height: 100PX;
+    background-color: rgba(114, 62, 235, 0.651);
+    text-align: center;
+    color: white;
+    position:relative;
+    bottom: 0;
+    
+}
+
+p
+{
+    font-size: 18px;
+}
+
